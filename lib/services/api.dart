@@ -12,7 +12,8 @@ class Api {
     var result = jsonDecode(response.body);
     List <Beauty> data = [];
     for (var element in result["products"]) {
-      data.add(Beauty.fromjson(element));
+      Beauty b1 =Beauty.fromjson(element);
+      data.add(b1);
     }
     return data;
   }
