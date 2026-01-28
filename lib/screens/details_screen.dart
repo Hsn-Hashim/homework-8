@@ -34,6 +34,10 @@ class DetailsScreen extends StatelessWidget {
                 child: Image.network(model.images![0]),
               ),
               Text(
+                model.title!,
+                style: TextStyle(color: Colors.white, fontSize: 30),
+              ),
+              Text(
                 model.description ?? "No description",
                 style: TextStyle(color: Colors.white),
               ),
